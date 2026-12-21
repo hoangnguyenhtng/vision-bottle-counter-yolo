@@ -1,6 +1,10 @@
-# YOLO Production Counting
+# YOLO Bottle Counting
 
 A computer vision practice project for detecting, tracking and counting **green, red and yellow bottles in video** using YOLO11, ByteTrack, OpenCV and a Tkinter desktop interface.
+
+**Repository:** `vision-bottle-counter-yolo`  
+**Technology:** Python, YOLO11, ByteTrack, OpenCV, Tkinter  
+**Visibility:** Public  
 
 [Tiếng Việt — Hướng dẫn đầy đủ](README.vi.md) · [Practice plan](HUONG_DAN_LUYEN_THI.md)
 
@@ -13,6 +17,8 @@ A computer vision practice project for detecting, tracking and counting **green,
 - Scripts for extracting frames, preparing YOLO data and training a new model.
 
 ## Quick start (Windows)
+
+Use the GitHub **Code** menu to copy the current clone URL, clone the repository, and open its root folder. Follow the environment and project-specific instructions below.
 
 From a clone of the repository:
 
@@ -68,3 +74,13 @@ The training script defaults to CPU and can download the YOLO11n base model. See
 This is a learning/demo application, not a validated factory counting system. The included checkpoint and sample video do not establish real-world accuracy; independent tests must cover occlusion, lighting, speed and class confusion. SQL Server integration is not implemented; the application marks an integration point in `save_record()`.
 
 Do not commit additional restricted video, confidential imagery or production credentials.
+
+## Verification checklist
+
+Check one bottle crossing once, temporary occlusion, reversed motion and multiple colors; compare per-color counts with manual annotations on independent video.
+
+These are recommended verification steps, not a claim that this README update executed builds, tests or device integration. Record the environment, inputs and observed results before relying on the project.
+
+## License and attribution
+
+No root-level license file was found during this review. Do not assume permission to redistribute; retain original credits and check licenses in nested projects, external libraries and assets.
