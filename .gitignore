@@ -33,3 +33,11 @@ Video_Wine_Bottle/*
 # File nháp
 app_action.py
 *.corrupt
+
+# Local environment configuration and tool caches
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
